@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "fetched": "2026-12-18T21:20:45+05:30",
+ "source": "Yahoo Finance (delayed)",
+ "items": [
+  {
+   "id": "nifty50",
+   "name": "NIFTY 50",
+   "kind": "index",
+   "value": 25728.55,
+   "decimals": 2,
+   "change_pct": 0.27,
+   "t": 1797588680,
+   "time": "2026-12-18T15:41:20+05:30"
+  },
+  {
+   "id": "sensex",
+   "name": "SENSEX",
+   "kind": "index",
+   "value": 83912.12,
+   "decimals": 2,
+   "change_pct": 0.39,
+   "t": 1797588741,
+   "time": "2026-12-18T15:42:21+05:30"
+  },
+  {
+   "id": "niftybank",
+   "name": "NIFTY BANK",
+   "kind": "index",
+   "value": 63909.6,
+   "decimals": 2,
+   "change_pct": 0.52,
+   "t": 1797588680,
+   "time": "2026-12-18T15:41:20+05:30"
+  },
+  {
+   "id": "midcap150",
+   "name": "NIFTY MIDCAP 150",
+   "kind": "index",
+   "value": 22859.25,
+   "decimals": 2,
+   "change_pct": 0.6,
+   "t": 1797588680,
+   "time": "2026-12-18T15:41:20+05:30"
+  },
+  {
+   "id": "usdinr",
+   "name": "USD/INR",
+   "kind": "fx",
+   "value": 92.3,
+   "decimals": 2,
+   "change_pct": 0.22,
+   "t": 1797607425,
+   "time": "2026-12-18T20:53:45+05:30"
+  },
+  {
+   "id": "gold",
+   "name": "GOLD (US$/OZ)",
+   "kind": "commodity",
+   "value": 3649.2,
+   "decimals": 1,
+   "change_pct": -2.29,
+   "t": 1797608441,
+   "time": "2026-12-18T21:10:41+05:30"
+  }
+ ]
+}
